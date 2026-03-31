@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Internship project</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-light bg-white">
+    <div class="container">
+      <span class="navbar-brand">Internship Project</span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" style="color: rgb(254, 250, 250);">
+    <h1>👩‍💻 Anuprabha</h1>
+    <p>Frontend Developer Intern </p>
+  </section>
+
+  <!-- Button Section -->
+  <section class="card">
+    <h2>Interactive Feature</h2>
+    <button class="btn btn-warning" onclick="changeColor()">Change Background</button>
+  </section>
+
+  <!-- API Section -->
+  <section class="card">
+    <h2>API Data</h2>
+    <button class="btn btn-light" onclick="getData()">Load Data</button>
+    <ul id="data"></ul>
+  </section>
+
+  <!-- Form Section -->
+  <section class="card">
+    <h2>FILL THE FORM</h2>
+    <form onsubmit="return validate()">
+      <input type="text" id="name" placeholder="Enter your name"><br><br>
+      <input type="email" id="email" placeholder="Enter your email"><br><br>
+      <textarea id="message" placeholder="Enter your message"></textarea><br><br>
+      <button class="btn btn-success">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <section style="color: red; padding: 10px;">
+      <p>✨ Internship Project</p>
+    </section>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
